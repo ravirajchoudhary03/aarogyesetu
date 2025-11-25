@@ -218,20 +218,11 @@ Example: APT1699523456789
 - [ ] PWA (Progressive Web App) support
 - [ ] Push notifications
 
-## 📞 Support
-
-For issues or questions:
-- Helpline: 1800-192-2345
-- Email: support@aarogyasetu.in (placeholder)
-
 ## 📄 License
 
 This is an educational project. All rights reserved.
 
 ## 👥 Credits
 
-Developed as a comprehensive healthcare platform demonstration.
-
 ---
 
-**Note:** This is a prototype/demo application. For production use, implement proper backend, database, security measures, and comply with healthcare data regulations (HIPAA, etc.).
